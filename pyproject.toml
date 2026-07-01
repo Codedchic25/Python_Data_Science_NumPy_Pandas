@@ -1,0 +1,17 @@
+[project]
+name = "numpy-pandas-masterclass"
+version = "1.0.0"
+description = "Enterprise Data Engineering & AI/ML Pipelines optimized with NumPy and Pandas"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+output_produse.xlsx
+output_produse.csv
+raport_tranzactii_final.csv
